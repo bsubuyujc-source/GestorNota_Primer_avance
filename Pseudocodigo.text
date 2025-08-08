@@ -1,0 +1,55 @@
+INICIO
+
+    MIENTRAS opción != 13 HACER
+
+        IMPRIMIR "====== GESTOR DE NOTAS ACADÉMICAS ======"
+        IMPRIMIR "1. Registrar nuevo curso"
+        IMPRIMIR "2. Mostrar todos los cursos y notas"
+        IMPRIMIR "3. Calcular promedio general"
+        IMPRIMIR "4. Contar cursos aprobados y reprobados"
+        IMPRIMIR "5. Buscar curso por nombre (búsqueda lineal)"
+        IMPRIMIR "6. Actualizar nota de un curso"
+        IMPRIMIR "7. Eliminar un curso"
+        IMPRIMIR "8. Ordenar cursos por nota (burbuja)"
+        IMPRIMIR "9. Ordenar cursos por nombre (inserción)"
+        IMPRIMIR "10. Buscar curso por nombre (búsqueda binaria)"
+        IMPRIMIR "11. Simular cola de revisión"
+        IMPRIMIR "12. Mostrar historial de cambios (pila)"
+        IMPRIMIR "13. Salir"
+        IMPRIMIR "Seleccione una opción: "
+        
+        LEER opción
+
+        SI opción == 1 ENTONCES
+            <registrar nuevo curso>
+        SINO SI opción == 2 ENTONCES
+            <mostrar cursos y notas>
+        SINO SI opción == 3 ENTONCES
+            <calcular promedio>
+        SINO SI opción == 4 ENTONCES
+            <contar aprobados y reprobados>
+        SINO SI opción == 5 ENTONCES
+            <búsqueda lineal>
+        SINO SI opción == 6 ENTONCES
+            <actualizar nota>
+        SINO SI opción == 7 ENTONCES
+            <eliminar curso>
+        SINO SI opción == 8 ENTONCES
+            <ordenar por nota>
+        SINO SI opción == 9 ENTONCES
+            <ordenar por nombre>
+        SINO SI opción == 10 ENTONCES
+            <búsqueda binaria>
+        SINO SI opción == 11 ENTONCES
+            <simular cola revisión>
+        SINO SI opción == 12 ENTONCES
+            <mostrar historial (pila)>
+        SINO SI opción == 13 ENTONCES
+            IMPRIMIR "Gracias por usar el Gestor de Notas Académicas. ¡Hasta pronto!"
+        SINO
+            IMPRIMIR "Opción inválida. Intente de nuevo."
+        FIN_SI
+
+    FIN_MIENTRAS
+
+FIN
